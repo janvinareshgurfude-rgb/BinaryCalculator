@@ -1,4 +1,4 @@
-\# Binary Calculator
+/*Lab 1: Maven & Unit Testing
 
 
 
@@ -14,7 +14,7 @@ A small Java/Maven project that represents unsigned binary numbers and performs 
 
 
 
-\## Overview
+\ Overview
 
 
 
@@ -42,7 +42,7 @@ The project is built around a `Binary` class that stores a binary number as a st
 
 
 
-\## Project Structure
+\ Project Structure
 
 
 
@@ -76,7 +76,7 @@ BinaryCalculator/
 
 
 
-\## Requirements
+\Requirements
 
 
 
@@ -102,7 +102,7 @@ mvn compile
 
 
 
-\## Running the Demo
+\ Running the Demo
 
 
 
@@ -134,7 +134,7 @@ Their multiplication is 1110111000000
 
 
 
-\## Running the Tests
+\ Running the Tests
 
 
 
@@ -162,7 +162,7 @@ This includes 6 constructor tests, 5 `add()` tests (pre-existing), and 3 dedicat
 
 
 
-\## Generating Documentation
+\Generating Documentation
 
 
 
@@ -188,7 +188,7 @@ target/site/apidocs/index.html
 
 
 
-\## Design Notes
+\ Design Notes
 
 
 
@@ -210,7 +210,7 @@ See the full project report for a detailed walkthrough of the design, algorithm 
 
 
 
-\## Testing Strategy
+\Testing Strategy
 
 
 
@@ -238,7 +238,7 @@ Each new method has at least 3 dedicated JUnit tests covering:
 
 
 
-\## Deliverables
+\ Deliverables
 
 
 
@@ -254,7 +254,7 @@ Each new method has at least 3 dedicated JUnit tests covering:
 
 
 
-\## Author
+\Author
 
 
 
